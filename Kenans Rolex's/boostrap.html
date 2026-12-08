@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <title>Kenans Rolex's</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    .hero-header {
+      background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url("Rolex klocka bakgrund.jpg");
+      background-position: center;
+      background-size: cover;
+    }
+
+    .watch-card {
+      min-height: 360px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      color: white;
+      background-position: center;
+      background-size: cover;
+      border-radius: 0.5rem;
+      overflow: hidden;
+    }
+
+    .watch-card p {
+      text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9);
+    }
+
+    .daytona {
+      background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.8), transparent 85%), url("Rolex Daytona.webp");
+    }
+
+    .submariner {
+      background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.8), transparent 85%), url("Rolex Submariner.avif");
+    }
+
+    .datejust {
+      background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.8), transparent 85%), url("Rolex Datejust.webp");
+    }
+
+    .reviews-carousel {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .review-slide {
+      min-height: 250px;
+      padding: 3rem 5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: center;
+      background: #f5f3ee;
+      border-radius: 0.75rem;
+    }
+
+    .review-slide blockquote {
+      margin: 0;
+      font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+    }
+
+    .review-slide footer {
+      margin-top: 1rem;
+      color: #5c5c5c;
+    }
+
+    .watch-image {
+      width: 100%;
+      height: clamp(280px, 55vw, 560px);
+      object-fit: contain;
+      background: #f5f3ee;
+      border-radius: 0.75rem;
+    }
+
+    .photo-carousel .carousel-control-prev,
+    .photo-carousel .carousel-control-next {
+      width: 10%;
+    }
+
+    .carousel-indicators [data-bs-target] {
+      background-color: #333;
+    }
+
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+      padding: 1.25rem;
+      background-color: rgba(0, 0, 0, 0.65);
+      border-radius: 50%;
+      background-size: 55%;
+    }
+
+    @media (max-width: 576px) {
+      .review-slide {
+        min-height: 280px;
+        padding: 3rem 2.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container-fluid p-5 text-white text-center hero-header">
+  <h1>Kenans Rolex's</h1>
+</div>
+  
+<div class="container mt-5">
+  <div class="row g-4">
+    <div class="col-sm-4">
+      <article class="watch-card daytona">
+        <h3>Rolex Daytona</h3>
+        <p>Daytona är en sportig kronograf framtagen för motorsport. Modellen är känd för sin tachymeterskala och sina tre register på urtavlan.</p>
+        <button type="button" class="btn btn-light align-self-start">Läs mer</button>
+      </article>
+    </div>
+    <div class="col-sm-4">
+      <article class="watch-card submariner">
+        <h3>Rolex Submariner</h3>
+        <p>Submariner är en klassisk dykarklocka med vridbar dykring och tydliga markeringar. Den kombinerar funktion för dykning med en tidlös design.</p>
+        <button type="button" class="btn btn-light align-self-start">Läs mer</button>
+      </article>
+    </div>
+    <div class="col-sm-4">
+      <article class="watch-card datejust">
+        <h3>Rolex Datejust</h3>
+        <p>Datejust är en elegant klassiker med datumvisning och den välkända Cyclops-linsen. Den finns i många olika storlekar, material och utföranden.</p>
+        <button type="button" class="btn btn-light align-self-start">Läs mer</button>
+      </article>
+    </div>
+  </div>
+</div>
+
+<section class="container mt-5" aria-labelledby="reviews-heading">
+  <h2 class="text-center mb-4" id="reviews-heading">Vad klockälskare uppskattar</h2>
+  <div id="reviewsCarousel" class="carousel slide reviews-carousel" data-bs-ride="carousel" data-bs-interval="7000">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#reviewsCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Omdöme 1"></button>
+      <button type="button" data-bs-target="#reviewsCarousel" data-bs-slide-to="1" aria-label="Omdöme 2"></button>
+      <button type="button" data-bs-target="#reviewsCarousel" data-bs-slide-to="2" aria-label="Omdöme 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <div class="review-slide">
+          <blockquote>”En tidlös design som känns lika rätt till vardags som vid speciella tillfällen.”</blockquote>
+          <footer>Kund om Datejust</footer>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <div class="review-slide">
+          <blockquote>”Genomtänkta detaljer och en robust känsla gör den till en klocka jag gärna använder varje dag.”</blockquote>
+          <footer>Kund om Submariner</footer>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <div class="review-slide">
+          <blockquote>”Sportig, elegant och lätt att känna igen – precis den stil jag letade efter.”</blockquote>
+          <footer>Kund om Daytona</footer>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#reviewsCarousel" data-bs-slide="prev" aria-label="Föregående omdöme">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#reviewsCarousel" data-bs-slide="next" aria-label="Nästa omdöme">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    </button>
+  </div>
+</section>
+
+<section class="container mt-5 mb-5" aria-labelledby="photos-heading">
+  <h2 class="text-center mb-4" id="photos-heading">Upptäck klockorna</h2>
+  <div id="watchPhotosCarousel" class="carousel slide photo-carousel" data-bs-ride="carousel" data-bs-interval="6000">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#watchPhotosCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Bild 1"></button>
+      <button type="button" data-bs-target="#watchPhotosCarousel" data-bs-slide-to="1" aria-label="Bild 2"></button>
+      <button type="button" data-bs-target="#watchPhotosCarousel" data-bs-slide-to="2" aria-label="Bild 3"></button>
+      <button type="button" data-bs-target="#watchPhotosCarousel" data-bs-slide-to="3" aria-label="Bild 4"></button>
+      <button type="button" data-bs-target="#watchPhotosCarousel" data-bs-slide-to="4" aria-label="Bild 5"></button>
+      <button type="button" data-bs-target="#watchPhotosCarousel" data-bs-slide-to="5" aria-label="Bild 6"></button>
+      <button type="button" data-bs-target="#watchPhotosCarousel" data-bs-slide-to="6" aria-label="Bild 7"></button>
+      <button type="button" data-bs-target="#watchPhotosCarousel" data-bs-slide-to="7" aria-label="Bild 8"></button>
+      <button type="button" data-bs-target="#watchPhotosCarousel" data-bs-slide-to="8" aria-label="Bild 9"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="Rolex Datejust 41.jpg" class="d-block watch-image" alt="Rolex Datejust 41">
+      </div>
+      <div class="carousel-item">
+        <img src="Rolex Datejust.webp" class="d-block watch-image" alt="Rolex Datejust">
+      </div>
+      <div class="carousel-item">
+        <img src="Rolex Daytona.webp" class="d-block watch-image" alt="Rolex Daytona">
+      </div>
+      <div class="carousel-item">
+        <img src="Rolex Oyster Perpetual.jpg" class="d-block watch-image" alt="Rolex Oyster Perpetual">
+      </div>
+      <div class="carousel-item">
+        <img src="Rolex Pre-owned Datejust.jpg" class="d-block watch-image" alt="Begagnad Rolex Datejust">
+      </div>
+      <div class="carousel-item">
+        <img src="Rolex Pre-owned Submariner.jpg" class="d-block watch-image" alt="Begagnad Rolex Submariner">
+      </div>
+      <div class="carousel-item">
+        <img src="Rolex Submariner.avif" class="d-block watch-image" alt="Rolex Submariner">
+      </div>
+      <div class="carousel-item">
+        <img src="Rolex submariner Wristshot.jpg" class="d-block watch-image" alt="Rolex Submariner på handleden">
+      </div>
+      <div class="carousel-item">
+        <img src="Rolex klocka bakgrund.jpg" class="d-block watch-image" alt="Rolex-klocka i närbild">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#watchPhotosCarousel" data-bs-slide="prev" aria-label="Föregående bild">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#watchPhotosCarousel" data-bs-slide="next" aria-label="Nästa bild">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    </button>
+  </div>
+</section>
+
+</body>
+</html>
